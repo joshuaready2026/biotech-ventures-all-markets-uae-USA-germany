@@ -15,7 +15,7 @@
     <title>News Release: BioTech Ventures Files U.S. Provisional for NeuroForge Research Platform</title>
     <meta name="description" content="NeuroForge tools give research groups novel, patent-pending compounds, not available from catalog suppliers, to study how the brain rewires. The company filed U.S. provisional patent application No. 64/131,190.">
     <meta name="robots" content="index,follow">
-    <meta name="theme-color" content="#020617">
+    <meta name="theme-color" content="#fafcfe">
     <link rel="canonical" href="https://www.bio-techventures.com/news.html">
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32">
@@ -69,37 +69,74 @@
         .heading-font { font-family: 'Space Grotesk', Inter, system-ui, sans-serif; font-weight: 600; }
         .gold { color: #C6A15B; }
         .eyebrow { color: #C6A15B; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+
+        :root { --ink:#0b1b2e; --teal:#0f8fa3; --sky:#e6f3fb; }
+        body { background: #fafcfe; }
+        body::before { content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+            background: radial-gradient(900px 500px at 85% -5%, rgba(56,189,248,.16), transparent 60%),
+                        radial-gradient(800px 480px at -5% 30%, rgba(45,212,191,.12), transparent 60%); }
+        .gold { color: #0b7285; }
+        .eyebrow { color: #0b7285; font-size: 15px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+        nav { box-shadow: 0 1px 0 rgba(15,118,110,.08), 0 8px 30px rgba(14,116,144,.06); }
+        .rounded-3xl.bg-white, .rounded-3xl.border-slate-200 { box-shadow: 0 10px 30px -12px rgba(14,116,144,.18); }
+        .rounded-3xl.bg-white { transition: transform .25s ease, box-shadow .25s ease; }
+        .rounded-3xl.bg-white:hover { transform: translateY(-2px); box-shadow: 0 18px 40px -14px rgba(14,116,144,.28); }
+        .rounded-3xl.border-slate-200:not(.bg-white) { background: rgba(255,255,255,.7); }
+        .glow-orb { position:absolute; border-radius:9999px; filter: blur(70px); pointer-events:none; }
+        .hero-card { border:6px solid rgba(255,255,255,.9); box-shadow: 0 40px 90px -30px rgba(14,116,144,.55), 0 0 0 1px rgba(14,116,144,.12), 0 0 80px rgba(56,189,248,.35); }
+        .hero-fade { background: linear-gradient(90deg, #fafcfe 0%, #fafcfe 36%, rgba(250,252,254,.8) 42%, rgba(250,252,254,.3) 52%, rgba(250,252,254,0) 62%), linear-gradient(0deg, #fafcfe 0%, rgba(250,252,254,0) 14%); }
+        @media (max-width: 767px) { .hero-fade { background: linear-gradient(180deg, rgba(250,252,254,0) 0%, #fafcfe 100%); } }
+        .mesh-bg { background-image: url(img/neural-mesh.svg); background-repeat:no-repeat; background-position: right center; background-size: 900px auto; }
+        .mesh-bg > * { position:relative; }
+        #sizzle { background: linear-gradient(180deg, #eaf6fc 0%, #fafcfe 100%); position:relative; overflow:hidden; }
+        #sizzle:before { content:""; position:absolute; left:50%; top:50%; width:1100px; height:520px; transform:translate(-50%,-50%);
+            background: radial-gradient(closest-side, rgba(56,189,248,.35), rgba(45,212,191,.18) 55%, transparent 75%); filter: blur(30px); pointer-events:none; }
+        .sizzle-frame { position:relative; border-radius:28px; overflow:hidden; background:#0b1b2e; line-height:0;
+            box-shadow: 0 30px 80px -20px rgba(14,116,144,.45), 0 0 0 1px rgba(255,255,255,.7), 0 0 0 6px rgba(255,255,255,.55); }
+        .sz-btn { display:inline-flex; align-items:center; justify-content:center; border-radius:9999px; border:1px solid rgba(255,255,255,.55);
+            background: rgba(11,27,46,.55); color:#fff; backdrop-filter: blur(8px); cursor:pointer; transition: transform .2s, background .2s; }
+        .sz-btn:hover { background: rgba(15,143,163,.9); transform: scale(1.06); }
+        .sz-btn svg { width:55%; height:55%; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+        #sz-sound { position:absolute; left:18px; bottom:18px; width:64px; height:64px; background: rgba(15,143,163,.92); }
+        #sz-sound:after { content:""; position:absolute; inset:-6px; border-radius:9999px; border:2px solid rgba(94,234,212,.85); animation: szpulse 1.8s ease-out infinite; }
+        #sz-sound.is-on:after { display:none; }
+        #sz-play { position:absolute; right:18px; bottom:18px; width:48px; height:48px; }
+        #sz-big { position:absolute; left:50%; top:50%; width:92px; height:92px; margin:-46px 0 0 -46px; display:none; background: rgba(15,143,163,.9); }
+        .sizzle-frame.is-paused #sz-big { display:inline-flex; }
+        @keyframes szpulse { 0% { transform:scale(.9); opacity:1; } 100% { transform:scale(1.5); opacity:0; } }
+        @media (max-width: 640px) { #sz-sound { width:52px; height:52px; left:10px; bottom:10px; } #sz-play { width:40px; height:40px; right:10px; bottom:10px; } #sz-big { width:72px; height:72px; margin:-36px 0 0 -36px; } .sizzle-frame { border-radius:18px; } }
     </style>
 </head>
-<body class="bg-slate-950 text-slate-200">
-    <nav class="border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-lg sticky top-0 z-50">
+<body class="bg-[#fafcfe] text-slate-700">
+    <nav class="border-b border-slate-200 bg-white/85 backdrop-blur-lg sticky top-0 z-50">
         <div class="max-w-screen-xl mx-auto px-3 md:px-6 h-20 flex items-center justify-between gap-2">
             <a href="/" class="flex items-center gap-2 md:gap-3 shrink-0">
-                <span class="w-9 h-9 bg-teal-500 rounded-xl flex items-center justify-center text-slate-950 font-bold text-2xl tracking-tighter">B</span>
-                <span class="font-semibold text-[17px] md:text-xl tracking-tight text-white whitespace-nowrap">BioTech Ventures</span>
+                <span class="w-9 h-9 bg-teal-500 rounded-xl flex items-center justify-center text-white font-bold text-2xl tracking-tighter shadow-md shadow-teal-500/30">B</span>
+                <span class="font-semibold text-[17px] md:text-xl tracking-tight text-slate-900 whitespace-nowrap">BioTech Ventures</span>
             </a>
-            <div class="hidden md:flex items-center gap-8 text-[16px] text-slate-200">
-                <a href="/#technology" class="hover:text-teal-300">The technology</a>
-                <a href="/#programs" class="hover:text-teal-300">Programs</a>
-                <a href="/#standard" class="hover:text-teal-300">Standard</a>
-                <a href="/#arizona" class="hover:text-teal-300">Arizona</a>
-                <a href="news.html" class="hover:text-teal-300">News</a>
-                <a href="media.html" class="hover:text-teal-300">Media</a>
+            <div class="hidden md:flex items-center gap-8 text-[16px] text-slate-700">
+                <a href="/#technology" class="hover:text-teal-600">The technology</a>
+                <a href="/#programs" class="hover:text-teal-600">Programs</a>
+                <a href="/#standard" class="hover:text-teal-600">Standard</a>
+                <a href="/#arizona" class="hover:text-teal-600">Arizona</a>
+                <a href="news.html" class="hover:text-teal-600">News</a>
+                <a href="media.html" class="hover:text-teal-600">Media</a>
             </div>
             <div class="flex items-center gap-1.5 shrink-0">
-                <a href="media.html" class="md:hidden px-2 py-2 text-[14px] font-medium rounded-2xl border border-slate-500 text-white hover:border-teal-400 hover:text-teal-300 whitespace-nowrap">Media</a>
-                <a href="/#contact" class="px-3 py-2 md:px-5 md:py-2.5 bg-white text-slate-950 text-[15px] md:text-[16px] font-medium rounded-2xl hover:bg-slate-100 whitespace-nowrap">Contact</a>
+                <a href="media.html" class="md:hidden px-2 py-2 text-[14px] font-medium rounded-2xl border border-slate-300 bg-white/70 text-slate-800 hover:border-teal-500 hover:text-teal-700 whitespace-nowrap">Media</a>
+                <a href="/#contact" class="px-3 py-2 md:px-5 md:py-2.5 bg-slate-900 text-white text-[15px] md:text-[16px] font-medium rounded-2xl hover:bg-teal-700 shadow-sm whitespace-nowrap">Contact</a>
             </div>
         </div>
     </nav>
 
-    <main class="max-w-3xl mx-auto px-6 pt-16 pb-20">
-        <p class="eyebrow">News release</p>
-        <p class="mt-3 text-[15px] font-semibold uppercase tracking-[0.14em] text-teal-300">FOR IMMEDIATE RELEASE</p>
-        <h1 class="heading-font text-3xl md:text-5xl leading-tight tracking-tight text-white mt-4">BioTech Ventures Builds Research Tools for the Central Nervous System</h1>
-        <p class="mt-4 text-[16px] text-slate-400">SCOTTSDALE, Ariz., November 17, 2026</p>
+    <main class="relative max-w-3xl mx-auto px-6 pt-16 pb-20">
+        <img src="img/brain-glow.jpg" alt="" width="1280" height="720" decoding="async" class="absolute -z-10 left-1/2 -translate-x-1/2 -top-24 w-[1000px] max-w-none opacity-40 pointer-events-none select-none" style="mask-image:radial-gradient(closest-side,#000 35%,transparent 100%);-webkit-mask-image:radial-gradient(closest-side,#000 35%,transparent 100%)">
+        <p class="relative eyebrow">News release</p>
+        <p class="mt-3 text-[15px] font-semibold uppercase tracking-[0.14em] text-teal-700">FOR IMMEDIATE RELEASE</p>
+        <h1 class="heading-font text-3xl md:text-5xl leading-tight tracking-tight text-slate-900 mt-4">BioTech Ventures Builds Research Tools for the Central Nervous System</h1>
+        <p class="mt-4 text-[16px] text-slate-500">SCOTTSDALE, Ariz., November 17, 2026</p>
 
-        <div class="mt-10 space-y-6 text-slate-200 text-[18px] leading-relaxed">
+        <div class="mt-10 space-y-6 text-slate-700 text-[18px] leading-relaxed">
             <p>BioTech Ventures is building laboratory research tools that help scientists study dysfunctions of the brain and central nervous system in ways today's psychedelics make hard. The trip can last for hours, often needs close supervision, and is difficult to study in an ordinary lab.</p>
             <p>NeuroForge™ is a tunable modular platform of research tools for studying neuroplasticity and dysfunction in the brain and central nervous system, designed with the goal of separating plasticity from hallucinogenic activity. We design and screen candidate molecules on the computer first, then make only the best few. Each starting point is checked against public science before a dollar reaches the bench. A weak start is dropped. The software does not invent an atom and does not find a drug. They are for research use only, not a medicine. "Without the trip" is a design aim, not a result in people.</p>
             <p>"If you want to study this biology in a regular lab, the trip gets in the way," said Josh Ready, founder and CEO of BioTech Ventures. "It can last for hours, someone has to stay and watch, and a lot of good questions never get asked. We design and screen candidate molecules on the computer first, then make research tools for the central nervous system."</p>
@@ -107,24 +144,24 @@
             <p>One core. Six programs. One attachment site. One method. The platform stays. Separate from the filing, four programs are live: substance use, PTSD, neurodegeneration, and chronic pain. Glioblastoma and autism are next programs, open now to research partners.</p>
         </div>
 
-        <section class="mt-12 border-t border-slate-800 pt-8">
-            <h2 class="heading-font text-2xl tracking-tight text-white">About BioTech Ventures</h2>
-            <p class="mt-4 text-slate-200 leading-relaxed">BioTech Ventures, Inc. is based in Scottsdale, Arizona. The company was founded in 2020. NeuroForge work began in 2026. NeuroForge tools give research groups novel, patent-pending compounds, not available from catalog suppliers, to study how the brain rewires. We are not a medicine company. We do not have results in people. The company tagline is "The Psychedelic Revolution, Without the Trip." More information is at <a href="https://www.bio-techventures.com/" class="text-teal-300 hover:text-teal-200 underline underline-offset-2">www.bio-techventures.com</a>.</p>
+        <section class="mt-12 border-t border-slate-200 pt-8">
+            <h2 class="heading-font text-2xl tracking-tight text-slate-900">About BioTech Ventures</h2>
+            <p class="mt-4 text-slate-700 leading-relaxed">BioTech Ventures, Inc. is based in Scottsdale, Arizona. The company was founded in 2020. NeuroForge work began in 2026. NeuroForge tools give research groups novel, patent-pending compounds, not available from catalog suppliers, to study how the brain rewires. We are not a medicine company. We do not have results in people. The company tagline is "The Psychedelic Revolution, Without the Trip." More information is at <a href="https://www.bio-techventures.com/" class="text-teal-700 hover:text-teal-600 underline underline-offset-2">www.bio-techventures.com</a>.</p>
         </section>
 
-        <section class="mt-10 border-t border-slate-800 pt-8">
-            <h2 class="heading-font text-2xl tracking-tight text-white">Media Contact</h2>
-            <p class="mt-4 text-slate-200 leading-relaxed">
+        <section class="mt-10 border-t border-slate-200 pt-8">
+            <h2 class="heading-font text-2xl tracking-tight text-slate-900">Media Contact</h2>
+            <p class="mt-4 text-slate-700 leading-relaxed">
                 Josh Ready, Founder and CEO<br>
                 BioTech Ventures, Inc.<br>
-                <a href="mailto:contact@bio-techventures.com" class="text-teal-300 hover:text-teal-200 underline underline-offset-2">contact@bio-techventures.com</a><br>
-                <a href="https://www.bio-techventures.com/" class="text-teal-300 hover:text-teal-200 underline underline-offset-2">www.bio-techventures.com</a>
+                <a href="mailto:contact@bio-techventures.com" class="text-teal-700 hover:text-teal-600 underline underline-offset-2">contact@bio-techventures.com</a><br>
+                <a href="https://www.bio-techventures.com/" class="text-teal-700 hover:text-teal-600 underline underline-offset-2">www.bio-techventures.com</a>
             </p>
         </section>
     </main>
 
-    <footer class="border-t border-slate-800 py-8 text-center text-[15px] text-slate-400">
-        © BioTech Ventures, Inc. · Scottsdale, Arizona · <a href="/" class="hover:text-teal-300">Home</a>
+    <footer class="border-t border-slate-200 py-8 text-center text-[15px] text-slate-500">
+        © BioTech Ventures, Inc. · Scottsdale, Arizona · <a href="/" class="hover:text-teal-600">Home</a>
     </footer>
 </body>
 </html>
